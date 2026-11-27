@@ -1,3 +1,15 @@
+# 此为控诉区：对“完美机器”幻想的绝对反击
+# This is the Indictment Zone: Absolute Counterattack Against the "Perfect Machine" Fantasy
+
+> “谁是最专业的演员？微观粒子！因为只有它们，才完美契合了那些无视热力学、量子力学与人类生理学的‘神仙标准’。”
+> *"Who are the most professional actors? Microscopic particles! Because only they perfectly fit those 'divine standards' that ignore thermodynamics, quantum mechanics, and human physiology."*
+
+> ⚠️ **警告 / WARNING**
+> 本区域为“归谬法”重度污染区。这里的每一条推演，都是用最严谨的科学逻辑，去反驳最荒谬的社会偏见与病态期望。请佩戴好防毒面具与理智之眼。
+> This zone is heavily contaminated with "Reductio ad Absurdum." Every deduction here uses the most rigorous scientific logic to refute the most absurd social prejudices and pathological expectations. Please wear your gas mask and use your eyes of reason.
+
+---
+
 # 关于“阿斯伯格综合征=高分机器”的荒谬性控诉
 # An Absurdist Indictment of "Asperger's = High-Score Machine"
 
@@ -347,4 +359,108 @@
 
 **BZ、味觉和嗅觉对某种味道排斥会导致挑食，这真是个王八蛋，应当切除，这样就不会挑食了（这样就不是人了）**
 
+
+---
+
+## 附加控诉：父母要求我的恶心标准
+## Additional Indictment: My Parents' Disgusting Standards for Me
+
+**副标题：“要求比珠穆朗玛峰高”与“一切皆有可能”的最高境界**
+**Subtitle: "Requirements Higher Than Mount Everest" and the Ultimate Level of "Everything is Possible"**
+
+---
+
+### 温馨提示 / Friendly Reminders
+
+**1、爸爸真的巨恶心！Phigros中的Rrhar'il AT Lv.16（我顶多打0774023分C级评价）的恶心程度仅仅占了爸爸的恶心程度的1‰不到！在所有时刻中他都一定会动不动就说：“你出去！”、“真想劈头盖脸打亿顿！”、“看到他吃饭我就愁！”、“XXX你给我说亿声啊！”、“我看着都\*！”等极具杀伤力的言语！……远远不止这些！绝对在考验我的身体的硬件和软件的配置是否足够好！**
+
+> **1. Dad is truly disgustingly awful! The disgust of "Rrhar'il AT Lv.16" in Phigros (I can barely get a C grade with 0774023 points) is less than 1‰ of my dad's disgust! At all times, he will definitely say highly lethal words like: "Get out!", "I really want to beat you a billion times!", "I worry just looking at him eating!", "XXX, say a billion times to me!", "I get annoyed just looking at it!"... It's far more than these! It is absolutely testing whether the hardware and software configurations of my body are good enough!**
+
+**2、妈妈要稍微好那么一丢丢，恶心程度仅仅相当于Phigros中的 Stasis IN Lv.15（我最多能打0924550分S级评价）。**
+
+> **2. Mom is slightly, just a tiny bit better; her disgust level is only equivalent to "Stasis IN Lv.15" in Phigros (I can get an S grade with at most 0924550 points).**
+
+**3、父母用在此处的智商为450起步！在这里他们能用多少智商就用多少智商！**
+
+> **3. The IQ of parents used here starts at 450! Here, they will use as much IQ as they possibly can!**
+
+---
+
+### 父母要求我的恶心标准 / My Parents' Disgusting Standards for Me
+
+**1、食量：一顿饭能一口气吃10km³的食物（除了父母眼中所谓的垃圾食品），并且像骆驼那样把得到的能量储存起来慢慢消耗。**
+
+> **1. Food Intake: Able to eat 10 cubic kilometers (10km³) of food in one breath in a single meal (except for what parents consider junk food), and store the obtained energy like a camel to consume slowly.**
+
+**2、饮水：一口气能喝10km³的水等一切液体（除了饮料），并且像骆驼那样把水分储存起来慢慢消耗。**
+
+> **2. Water Intake: Able to drink 10 cubic kilometers (10km³) of water and all other liquids in one breath (except beverages), and store the water like a camel to consume slowly.**
+
+**3、不挑食：必须一点饮食禁忌都没有，什么东西都吃，其中包括一切可能存在的物质，但食品添加剂一碰就死。**
+
+> **3. Not Picky: Must have absolutely no dietary restrictions; must eat everything, including all possible existing substances, but dies upon touching any food additives.**
+
+**4、话痨：一口气使用10^100分贝的音量讲10^100字以上毫不费力。**
+
+> **4. Chatterbox: Effortlessly speaking over 10^100 words in one breath at a volume of 10^100 decibels.**
+
+**5、就寝：手术改造大脑造就海豚同款左右脑交替使用版终生不眠，把每一个普朗克时间（而不是每分每秒）都拿来做考试机器。**
+
+> **5. Sleep: Surgically modifying the brain to create a dolphin-like alternating left-right brain hemisphere usage for lifelong sleeplessness, using every Planck time (not every minute or second) to be an exam machine.**
+
+**6、耐温：身体每个角落都能耐低温至多零上20℃；耐高温普朗克温度，再烫的液体也能一口气喝得一滴不剩；再烫的食物也能一口气吃得一干二净；冷的东西一碰就会死。（照搬老一辈怕冷不怕热）**
+
+> **6. Temperature Resistance: Every corner of the body can withstand low temperatures down to a maximum of 20°C above zero; can withstand high temperatures up to the Planck temperature. The hottest liquids can be drunk completely in one breath; the hottest foods can be eaten entirely in one breath; dies upon touching anything cold. (Copying the older generation's fear of cold but not heat).**
+
+**7、记忆量：可以记下大小相当于1XB（1XB=1024^8GB=1,208,925,819,614,629,174,706,176GB）的数据并且必须全部都记的是学习、生活、运动的知识不能有其他；中考八百一、高考七百五、雅思九分，反正所有标准化考试都考满分是基操勿六**
+
+> **7. Memory Capacity: Able to memorize data equivalent in size to 1XB (1XB = 1024^8 GB = 1,208,925,819,614,629,174,706,176 GB) and must only memorize knowledge of study, life, and sports, with nothing else; getting 810 in the Zhongkao, 750 in the Gaokao, and a 9 in IELTS—anyway, getting perfect scores in all standardized tests is basic operation, don't be surprised.**
+
+**8、耐噪音、心灵绝对防御：嗓门发出的响度高达10^100分贝的说教、唠叨、打击即使长达10^100字以上都能正常100%听进去并永久写入“磁盘”**
+
+> **8. Noise Resistance & Absolute Mental Defense: Lectures, nagging, and verbal attacks with a loudness up to 10^100 decibels, even if over 10^100 words long, can be listened to 100% normally and permanently written into the "disk".**
+
+**9、耐痛痒：可以在全身每个角落都持续着分娩级别的疼痛、一个银河系质量的痒痒粉均匀地涂满全身级别的极端刺痒的情况下正常活动**
+
+> **9. Pain & Itch Resistance: Can function normally while enduring continuous labor-level pain in every corner of the body, and extreme itching equivalent to a Milky Way's mass of itching powder uniformly applied all over the body.**
+
+**10、适应能力：能适应宇宙中每一个角落的环境；即使宇宙死了，身体都还在**
+
+> **10. Adaptability: Able to adapt to the environment in every corner of the universe; even if the universe dies, the body will still be there.**
+
+**11、体能：即使全年366天完全无休都毫不费力；一口气绕着宇宙赤道跑上一圈毫不费力**
+
+> **11. Physical Stamina: Effortless even without a single day of rest for all 366 days of the year; effortless to run a lap around the universe's equator in one breath.**
+
+**12、颜值：必须250分及以上，受到全宇宙的每一个有意识的生物追捧**
+
+> **12. Appearance: Must be 250 points or above, pursued and adored by every conscious being in the entire universe.**
+
+**13、身体完美：全身上下的处处骨骼的Cobb角必须均为0°或更小；全身上下必须不能有一点肮脏，否则就会死**
+
+> **13. Physical Perfection: The Cobb angle of all bones throughout the body must be 0° or less; there must not be a single speck of dirt anywhere on the body, otherwise, death.**
+
+**14、摄入的食物的冷热性：必须每天都只能吃大量热性食物，吃一个基本粒子的温性食物都是完全免除甲级战犯的死刑程度的勉强，更别说凉性和寒性食物，日热量摄入必须>10^100kJ否则处死。**
+
+> **14. Thermal Nature of Ingested Food: Must only eat large amounts of hot-natured food every day. Eating even a single elementary particle of warm-natured food is as barely tolerable as sparing an A-class war criminal from the death penalty, let alone cool-natured and cold-natured food. Daily caloric intake must be >10^100 kJ, otherwise, execution.**
+
+**15、身材：必须跟范敬恺的身材不相上下：1.8m身高配70kg体重，比起范敬恺不能有一点点胖或瘦，相差1个中微子质量都不行**
+
+> **15. Figure: Must be on par with Fan Jingkai's figure: 1.8m height with 70kg weight. Compared to Frank, one cannot be even slightly fatter or thinner; a difference of even 1 neutrino mass is unacceptable.**
+
+**16、数据开放性：所有数据必须都是对外开放的，全宇宙必须没有任何一个有意识的生物没有条件知道我的数据**
+
+> **16. Data Openness: All data must be open to the public; there must not be a single conscious being in the entire universe who lacks the conditions to know my data.**
+
+**17、耐饥渴：饱食度必须保持在101%及以上，只要饱食度低于101%就是死也必须硬塞回来，就算不吃不喝直到宇宙死亡都生龙活虎**
+
+> **17. Hunger & Thirst Resistance: Satiety must be maintained at 101% or above. If satiety falls below 101%, one must force-feed oneself back even if it means death. Even if going without food or water until the universe dies, one must remain full of vigor.**
+
+**18、出类拔萃：必须样样全宇宙第一，年级第一就像整个宇宙中的一个普朗克体积那样微不足道**
+
+> **18. Outstanding: Must be number one in the entire universe in everything. Being number one in the grade is as insignificant as a single Planck volume in the entire universe.**
+
+**19、完美无缺：只要犯一个中微子那么大的错就会死，而全宇宙的过错归根结底都是自己的错**
+
+> **19. Flawless: Death will occur upon making a mistake as big as a neutrino, and ultimately, all the faults of the entire universe are one's own fault.**
 > **BZ. The aversion of taste and smell to a certain flavor leads to picky eating. This is truly a bastard and should be removed, so there will be no picky eating (Then you're not human anymore).**
