@@ -13,6 +13,7 @@
 - [Week 10](#can-you-guess-week-10--november-1-2026---november-6-2026)
 - [Week 11](#can-you-guess-week-11--november-8-2026---november-13-2026)
 - [Week 12](#can-you-guess-week-12--november-15-2026---november-20-2026)
+- [Week 13](#can-you-guess-week-13--november-22-2026---november-27-2026)
 
 ### 伊始：一个夜晚（2026年8月19日23:00 - 2026年8月20日 01:30）的TON-618级脑洞
 ### Inception: A TON-618-level brainstorm from one night (23:00, August 19, 2026 - 01:30, August 20, 2026)
@@ -1358,10 +1359,6 @@ You'd choose A: get 700 total in traditional exam but can't create anything by h
 
 ### Can you guess? (Week 12 / November 15, 2026 - November 20, 2026)
 
-[Words in brackets: Answer of my first intuition]
-
-Words with asterisk: Words that I know spelling but don't know meaning*
-
 g_u_: [Gauss]
 
 c_r_: [chromium] courage corporate cooperation cooperate
@@ -1533,5 +1530,79 @@ From 2^1, 2^2 to 2^40, what're them?
 What does the abbreviation 'ATBC' mean? What is it? [Acetyl TriButyl Citrate, the best plasticizer of PolyVinyl Chloride for inflatables ever]
 
 Elements that named after a person are not all artificial elements, there's an exception. Who's this exception? [Gadolinium. It's named after J.Gadolin]
+
+---
+
+### Can you guess? (Week 13 / November 22, 2026 - November 27, 2026)
+
+d_p_p_t_t_: [disproportionation]
+
+a_t: [agent] ant alt act abreact art attempt*
+
+p_r_s_f_: [pyrosulfate]
+
+p_h_: [polyhalide] prehistoric* prohibit
+
+i_t_h_: [interhalide] interhalogen
+
+k_k_: [Khanka] knockout kayaking*
+
+h_g_: [hydrargyrum] huge hugging hiragana
+
+k_t_: [Katuri] Kazakhstan krypton Kitkat kitchen kitten Kitty katakana
+
+d_s_: dysprosium [darmstadtium] dash dashboard dose description dossier
+
+
+Question & [Answer]
+
+Write down English names of all oxyacid of halogens, including: HXO, HXO2, HXO3, HXO4.
+
+[
+
+HOF: hypofluorous acid
+
+HClO: hypochlorous acid
+
+HBrO: hypobromous acid
+
+HIO: hypoiodous acid
+
+HAtO: hypoastatous acid
+
+HTsO: hypotennessous acid
+
+HClO2: chlorous acid
+
+HBrO2: bromous acid
+
+HIO2: iodous acid
+
+HAtO2: astatous acid
+
+HTsO2: tennessous acid
+
+HClO3: chloric acid
+
+HBrO3: bromic acid
+
+HIO3: iodic acid
+
+HAtO3: astatic acid
+
+HTsO3: tennessic acid
+
+HClO4: perchloric acid
+
+HBrO4: perbromic acid
+
+HIO4: periodic acid
+
+HAtO4: perastatic acid
+
+HTsO4: pertennessic acid
+
+]
+
 
 ---
