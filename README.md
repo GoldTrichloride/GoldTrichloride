@@ -21,6 +21,7 @@
 - [🧂 氯总的“食盐替代品”打假指南 / Mr. Chloride's Guide to "Table Salt Alternatives"](./table_salt_alteratives.md)
 - [🍛 魔改 Parody](Parody.md)
 - [🧩 填词脑洞集 / Can you guess?](./Can_you_guess.md)
+- [🎂 元素周期表仿真蛋糕图鉴 / Periodic Table Simulation Cake Encyclopedia](Periodic_Table_Cakes.md)
 - [💘 控诉 / Indictment](./Indictment.md)
 - [✍️ 我的名称来源 / The Origin of my name](./The_Origin_of_Mr_Chloride.md)
 
