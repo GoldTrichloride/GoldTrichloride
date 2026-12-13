@@ -14,6 +14,8 @@
 - [Week 11](#can-you-guess-week-11--november-8-2026---november-13-2026)
 - [Week 12](#can-you-guess-week-12--november-15-2026---november-20-2026)
 - [Week 13](#can-you-guess-week-13--november-22-2026---november-27-2026)
+- [Week 14](#can-you-guess-week-14--november-29-2026---december-4-2026)
+- [Week 15](#can-you-guess-week-15--december-6-2026---december-11-2026)
 
 ### 伊始：一个夜晚（2026年8月19日23:00 - 2026年8月20日 01:30）的TON-618级脑洞
 ### Inception: A TON-618-level brainstorm from one night (23:00, August 19, 2026 - 01:30, August 20, 2026)
@@ -1604,5 +1606,115 @@ HTsO4: pertennessic acid
 
 ]
 
+
+---
+
+### Can you guess? (Week 14 / November 29, 2026 - December 4, 2026)
+
+v_g_: [vigorous] vague*
+
+p_g_: [pentagon] polygon pragmatic* pregnant program
+
+h_g_: [hydrargyrum] hexagon heptagon huge high
+
+c_c_g_: [carcinogenic] 
+
+c_c_n: [cocoon] concern
+
+u_g_: [urgent] urge urgency 
+
+d_g_: [degree] doggabyte
+
+h_e_: [household] harness*
+
+j_l_: [jealous] jelly
+
+v_t_: [velocity] virtual volatile
+
+m_m_c_: [micromolecule] 
+
+_g_t_: [argentum] Argentina urgently agents register
+
+_o_y_: [praseodymium] neodymium
+
+h_c_: [heck] hacker hectare
+
+w_i_d: [weird]
+
+_t_d_: [attitude] latitude longitude altitude magnitude
+
+c_v_: [cavity] caviar clover clever cave cover
+
+m_n_s_: magnesium [manganese] monospace
+
+_c_p_: [accompany] participate chlorocyclopentane
+
+l_k_: [leaky] lackluster* looked lacked
+
+c_b: [crab] Coulomb cobb
+
+a_w_: [archway]
+
+t_nt_: [tkinter] tentative
+
+f_s_: [fossil] fascinating fantasy fast forecast
+
+c_ff_n: [chiffon] coffin
+
+t_m_u: [Tiramisu]
+
+i_t_d_: [intruder] intended intimidate*
+
+c_t_: [cotangent] cotton cute citric citrate citrus
+
+ac_: [acetic] acetate academic access account accurate accuracy
+
+e_g_g_: [engage]
+
+_g_l_: [eagle] regular
+
+Question & [Answer]
+
+What the heck is the stinky taste in boiled eggs but not in egg tarts? [Thermal decomposition of sulfur-containing amino acids in protein produce volatile micromolecule sulfides, with extreme stink]
+
+Some isotopes have unique names, such as Deuterium (D, H-2) and Tritium (T, H-3). Anyone else? [Of course! Ionium (Io, Th-230)]
+
+---
+
+### Can you guess? (Week 15 / December 6, 2026 - December 11, 2026)
+
+c_u_k: [chunk] chuck*
+
+dich_: [dichromic] dichromate dichloromethane
+
+_p_c_: [application] appreciate
+
+_h_r_: [theoretical] theory rhetoric*
+
+i_c_: [inconvenient] inconvenience incorporate include incredible incident incidence illicit
+
+f_b_: [frostbite] fiber fabric flexible
+
+g_m_n_: [Gemini] gemstone*
+
+w_t_: [witness] with whether whatever water
+
+t_u_: [taught] true trust truck trunk trump
+
+h_i_: [helium] holmium hafnium hassium healing
+
+_v_t_: [eventually] advantage
+
+g_t_: [Gettyimages] gotta gotcha gather gateway
+
+j_w_: [jewel] jewelry Jewish jimsonweed
+
+d_r_: [duration*] diarrhea democratic democracy dart
+
+Question & [Answer]
+
+For animals, what's the difference between slaughter and abuse? [In ethical norm, the animals are stunned before slaughter, die without too much pain, for meat or leather or other products; but are woken before abuse, death or serious injury can occur and feel in every second, for some bad guys' illicit pleasure.]
+
+Capsaicin, gingerol, piperine, etc. brings feeling of pain like burning, but it's not a torture but an enjoy, what's going on there? [Brain produces endorphin at the same time to reduce this pain and bring sense of well-being, so hot and spicy're addictive.]
 
 ---
